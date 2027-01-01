@@ -2,13 +2,17 @@
 
 [![Build status](https://github.com/TaterClient/TClient/workflows/Build/badge.svg)](https://github.com/TaterClient/TClient/actions/workflows/build.yml)
 
-### Taters custom ddnet client with some modifications
+### 1310-Client — T-Client tabanlı özel DDNet istemcisi
 
 Not guaranteed to be bug free, but I will try to fix them.
 
 If ddnet devs are reading this and want to steal my changes please feel free.
 
 Thanks to tela for the logo design, and solly for svg <3
+
+### Project notes
+
+1310-Client is a personal fork based on TClient. Existing upstream functionality and third-party license notices are retained. Internal `tclient` paths and configuration identifiers remain unchanged for compatibility.
 
 ### Links
 

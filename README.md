@@ -10,7 +10,11 @@ If ddnet devs are reading this and want to steal my changes please feel free.
 
 Thanks to tela for the logo design, and solly for svg <3
 
-### Project notes\n\n1310-Client is a personal fork based on TClient. Existing upstream functionality and third-party license notices are retained. Internal `tclient` paths and configuration identifiers remain unchanged for compatibility.\n\n### Links
+### Project notes
+
+1310-Client is a personal fork based on TClient. Existing upstream functionality and third-party license notices are retained. Internal `tclient` paths and configuration identifiers remain unchanged for compatibility.
+
+### Links
 
 [Discord](https://discord.gg/BgPSapKRkZ)
 [Website](https://tclient.app)

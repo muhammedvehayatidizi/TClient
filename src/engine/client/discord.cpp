@@ -123,7 +123,7 @@ public:
 		mem_zero(&m_Activity, sizeof(DiscordActivity));
 
 		str_copy(m_Activity.assets.large_image, "tclient_logo");
-		str_copy(m_Activity.assets.large_text, "TClient logo");
+		str_copy(m_Activity.assets.large_text, "1310-Client");
 		m_Activity.timestamps.start = time_timestamp();
 		str_copy(m_Activity.details, "Offline");
 		m_Activity.instance = false;
@@ -138,7 +138,7 @@ public:
 		str_copy(m_Activity.assets.large_image, "tclient_logo");
 		str_copy(m_Activity.assets.large_text, "TClient logo");
 		m_Activity.timestamps.start = time_timestamp();
-		str_copy(m_Activity.name, "Online");
+		str_copy(m_Activity.name, "1310-Client oynuyor");
 		m_Activity.instance = true;
 
 		str_copy(m_Activity.details, ServerInfo.m_aName);
